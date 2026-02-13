@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>What could this be?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div class="container">
+    <div id="word"></div>
+
+    <div id="result">
+        <img id="mainImage" src="minion.jpg" alt="Result">
+        <p id="questionText">Will you be my Valentine? 😏</p>
+        <div class="buttons">
+            <button id="yesBtn" onclick="handleYes()">Yes</button>
+            <button onclick="handleNo()">No</button>
+        </div>
+    </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="animation.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    background-color: #749470;
+}
+
+.container {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+#word {
+    font-size: clamp(24px, 8vw, 48px);
+    max-width: 90vw;
+    opacity: 0;
+}
+
+@keyframes slideFade {
+    0% { transform: translateX(-300px); opacity: 0; }
+    15% { transform: translateX(0); opacity: 1; }
+    85% { transform: translateX(0); opacity: 1; }
+    100% { transform: translateX(300px); opacity: 0; }
+}
+
+#result {
+    display: none;
+    animation: fadeIn 1s ease forwards;
+}
+
+#result img {
+    max-width: 90vw;
+    max-height: 60vh;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+button {
+    width: 120px;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: #000;
+    color: #fff;
+    transition: width 0.4s ease, height 0.4s ease;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+p {
+    font-size: 36px;
+}
